@@ -1,0 +1,244 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+}
+
+.container {}
+
+.container-navbar {
+    width: 100%;
+    height: 10vh;
+}
+
+.ul-navbar {
+        background-color: rgb(24, 171, 200);
+        display: flex;
+        height: 90%;
+        justify-content: center;
+        align-items: center;
+}
+
+.li-navbar {
+    list-style-type: none;
+    padding: 15px;
+    margin: 5px;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+}
+
+.li-navbar:hover{
+    background-color: rgb(0, 0, 0);
+    transition: 0.2s ease-in-out;
+    transition-delay: 0.2s;
+    border-radius: 8px;
+}
+
+.a-navbar {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.container-content {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 55vh;
+}
+
+.container-navbar {
+    background-color: rgb(0, 0, 0);
+}
+
+.a-content {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 35px;
+    width: 520px;
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 80px;
+    box-shadow: 5px 5px 15px 5px #000000; 
+    box-shadow: 5px 5px 15px 5px #000000;
+}
+
+.img-content {
+    width: 495px;
+    height: 230px;
+}
+
+.container-footer {
+    height: 35vh;
+    background-color: rgb(24, 171, 200);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.h1-footer {
+    font-size: 25px;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-content-satu {
+    font-size: 14px;
+    width: 100%;         /* Mengatur lebar gambar baru */
+    height: 80px;         /* Menjaga proporsi gambar */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;    /* Posisikan ke tengah (opsional) */
+    margin-right: auto;   /* Posisikan ke tengah (opsional) */
+}
+
+.container-content-dua {
+    font-size: 15px;
+    width: 100%;         /* Mengatur lebar gambar baru */
+    height: 50px;         /* Menjaga proporsi gambar */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;    /* Posisikan ke tengah (opsional) */
+    margin-right: auto;   /* Posisikan ke tengah (opsional) */
+}
+
+.container-content-tiga {
+    width: 500px;
+    display: block;        /* Mengubah gambar dari inline menjadi block */
+    margin: 70px auto;     /* Rata tengah horizontal & memberi jarak atas-bawah */
+    max-width: 100%;       /* Gambar tidak akan pernah keluar dari layar HP */
+    height:20%;          /* Menjaga proporsi gambar agar tidak gepeng */
+    border-radius: 8px; /* Posisikan ke tengah (opsional) */
+}
+
+.container-content-empat {
+    font-size: 19px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 150px;
+}
+
+.container-content-lima {
+    width: 200px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.container-content-enam {
+    font-size: 19px;
+    width: 700px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    margin: 200px;
+    margin-top: 10px;
+}
+
+.container-content-tujuh {
+    width: 200px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -10%;
+}
+
+.container-content-delapan {
+    font-size: 19px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 150px;
+}
+
+.container-content-sembilan {
+    width: 200px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.container-content-sepuluh {
+    font-size: 19px;
+    width: 700px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    margin: 200px;
+    margin-top: -10px;
+}
+
+.container-content-sebelas {
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -10%;
+}
+
+.container-content-dua-belas {
+    font-size: 19px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 150px;
+}
+
+.container-content-tiga-belas {
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10%;
+}
+
+.container-content-empat-belas {
+    font-size: 19px;
+    width: 700px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    margin: 200px;
+    margin-top: 10px;
+}
+
+.container-footer-ending {
+    width: 100%;
+    height: 250px;
+    font-size: 17px;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(24, 171, 200);;
+    text-align: center;
+    margin-top: -150px;
+}
